@@ -7,7 +7,7 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "start": "node -r ts-node/register --env-file=.env src/basic-chat/index.ts"
+    "start": "node -r ts-node/register --env-file=.env src/flight-assistant/index.ts"
   },
   "devDependencies": {
     "@types/node": "^26.6.3",
